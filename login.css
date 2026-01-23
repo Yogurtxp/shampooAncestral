@@ -1,0 +1,214 @@
+/* =========================
+   RESET
+   ========================= */
+   * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  
+  /* =========================
+     BODY
+     ========================= */
+  body {
+    min-height: 100vh;
+    background: linear-gradient(180deg, #eef5f0 0%, #f6faf7 100%);
+    color: #1f2933;
+  }
+  
+  /* =========================
+     TOP BAR
+     ========================= */
+  .top-bar {
+    background: #2e7d32;
+    color: #fff;
+    text-align: center;
+    padding: 8px;
+    font-size: 13px;
+  }
+  
+  /* =========================
+     HEADER
+     ========================= */
+  .header {
+    background: #f1f8f4;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid #d6e7dd;
+  }
+  
+  .logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #1b5e20;
+  }
+  
+  /* =========================
+     TITLE
+     ========================= */
+  .title-bar {
+    background: #eaf4ee;
+    color: #1b5e20;
+    text-align: center;
+    padding: 15px;
+    border-bottom: 1px solid #d6e7dd;
+  }
+  
+  .title-bar h2 {
+    font-size: 20px;
+    letter-spacing: 1px;
+  }
+  
+  /* =========================
+     CONTAINER
+     ========================= */
+  .login-container {
+    display: flex;
+    gap: 40px;
+    padding: 40px;
+    max-width: 1000px;
+    margin: 40px auto;
+    background: #ffffff;
+    border-radius: 14px;
+    border: 1px solid #e4efe8;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  }
+  
+  /* =========================
+     BOXES
+     ========================= */
+  .login-box,
+  .register-box {
+    flex: 1;
+  }
+  
+  h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+    color: #1b5e20;
+  }
+  
+  p {
+    font-size: 14px;
+    margin-bottom: 18px;
+    color: #4b5563;
+  }
+  
+  /* =========================
+     FORM
+     ========================= */
+  label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #374151;
+  }
+  
+  input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 14px;
+    border-radius: 8px;
+    border: 1px solid #cfe3d6;
+    background: #f9fdfb;
+  }
+  
+  input:focus {
+    outline: none;
+    border-color: #2e7d32;
+    background: #ffffff;
+  }
+  
+  /* =========================
+     BUTTONS
+     ========================= */
+  .btn {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background: #2e7d32;
+    color: #fff;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 20px;
+    transition: background 0.2s ease, transform 0.2s ease;
+  }
+  
+  .btn:hover {
+    background: #256628;
+    transform: translateY(-1px);
+  }
+  
+  .btn.secondary {
+    width: auto;
+    padding: 10px 24px;
+    background: transparent;
+    color: #2e7d32;
+    border: 1px solid #2e7d32;
+  }
+  
+  .btn.secondary:hover {
+    background: #2e7d32;
+    color: #fff;
+  }
+  
+  /* =========================
+     REGISTER FORM
+     ========================= */
+  .register-form {
+    display: none;
+    margin-top: 20px;
+  }
+  
+  /* =========================
+     SUCCESS MESSAGE
+     ========================= */
+  .success-message {
+    display: none;
+    margin-top: 20px;
+    padding: 12px;
+    background: #f3faf6;
+    color: #1b5e20;
+    border: 1px solid #c8e6c9;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+  }
+
+  .success {
+    display: none;
+    color: #2e7d32;
+    font-weight: bold;
+    margin-top: 10px;
+  }
+  
+  
+  /* =========================
+     VOLVER
+     ========================= */
+  .volver {
+    margin-top: 20px;
+  }
+  
+  .volver a {
+    color: #2e7d32;
+    text-decoration: none;
+    font-size: 14px;
+  }
+  
+  .volver a:hover {
+    text-decoration: underline;
+  }
+  
+  /* =========================
+     RESPONSIVE
+     ========================= */
+  @media (max-width: 768px) {
+    .login-container {
+      flex-direction: column;
+      padding: 25px;
+    }
+  }
+  

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Inicio de sesión</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+  <!-- Barra superior -->
+  <div class="top-bar"></div>
+
+  <!-- Header -->
+  <header class="header">
+    <h1 class="logo">Ancestral</h1>
+  </header>
+
+  <!-- Título -->
+  <div class="title-bar">
+    <h2>INICIO DE SESIÓN</h2>
+  </div>
+
+  <!-- Contenedor -->
+  <main class="login-container">
+
+    <!-- LOGIN -->
+    <section class="login-box">
+      <h3>Login</h3>
+      <p>Inicia sesión con tu correo electrónico.</p>
+
+      <form id="loginForm">
+        <label>Email *</label>
+        <input type="email" id="loginEmail" required>
+
+        <label>Contraseña *</label>
+        <input type="password" id="loginPassword" required>
+
+        <button type="submit" class="btn">INICIAR SESIÓN</button>
+
+        <p id="loginError" class="error"></p>
+      </form>
+    </section>
+
+    <!-- REGISTRO -->
+    <section class="register-box">
+      <h3>CREAR CUENTA</h3>
+      <p>Regístrate para poder iniciar sesión.</p>
+
+      <label>Usuario</label>
+      <input type="text" id="registerUser">
+
+      <label>Correo</label>
+      <input type="email" id="registerEmail">
+
+      <label>Contraseña</label>
+      <input type="password" id="registerPassword">
+
+      <button class="btn secondary" onclick="crearUsuario()">
+        CREAR CUENTA
+      </button>
+
+      <p id="successMessage" class="success">
+        Usuario creado con éxito ✅
+      </p>
+
+      <h4><a href="index.html">Volver</a></h4>
+    </section>
+
+  </main>
+
+  <script src="login.js"></script>
+</body>
+</html>
